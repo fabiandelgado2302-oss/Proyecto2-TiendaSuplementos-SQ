@@ -1,0 +1,5 @@
+﻿IdPedido,FechaPedido,EstadoActual,TotalPedido,EstadoAnterior,EstadoNuevo,FechaCambio,Responsable
+31,2026-12-05 22:23:53.823,Entregado,17675.00,NULL,Confirmado,2026-12-05 22:23:53.823,SISTEMA_WEB
+31,2026-12-05 22:23:53.823,Entregado,17675.00,Confirmado,En preparacion,2026-12-05 22:23:53.910,bodega_cr
+31,2026-12-05 22:23:53.823,Entregado,17675.00,En preparacion,Enviado,2026-12-05 22:23:53.910,bodega_cr
+31,2026-12-05 22:23:53.823,Entregado,17675.00,Enviado,Entregado,2026-12-05 22:23:53.910,mensajero_cr
