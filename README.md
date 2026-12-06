@@ -2,7 +2,10 @@
 
 **Curso:** Introducción al Análisis de Datos (BA1002)  
 **Institución:** Tecnológico de Costa Rica (TEC)  
-**Integrante:** Fabián Antonio Delgado León  
+**Integrantes:**
+* Fabián Antonio Delgado León (Carné: 2026801688)
+* Andrés Alejandro Carrillo Arroyo (Carné: 201716733)
+* Ostin José Sánchez Ruiz (Carné: 201822865) 
 
 ---
 
